@@ -1,0 +1,13 @@
+package com.sit.UserMgtBackend;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class UserMgtBackendApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
